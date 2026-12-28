@@ -94,4 +94,5 @@ vonKhoiTao({"id":"von","donVi":"triệu đồng","donViGoc":"triệu đồng","r
  document.addEventListener('click',function(ev){var t=ev.target.closest('.tu');if(!t){pop.style.display='none';return}var g=GL[+t.getAttribute('data-g')];pop.innerHTML='<b>'+g[0]+'</b>: '+g[1]+'<br>'+g[2];pop.style.display='block';var r=t.getBoundingClientRect();pop.style.left=Math.max(8,Math.min(window.scrollX+r.left,window.scrollX+document.documentElement.clientWidth-320))+'px';pop.style.top=(window.scrollY+r.bottom+6)+'px'});
  if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})}
 })();</script>
+<script>document.querySelectorAll('.ns').forEach(function(e){var t=e.getAttribute('data-t').split('-'),y=new Date().getFullYear();e.textContent=' (sinh năm '+(y-t[1])+' đến '+(y-t[0])+')'});</script>
 </body></html>
